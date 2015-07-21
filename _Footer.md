@@ -1,0 +1,1 @@
+&copy Bijaya Prasad Kuikel .. Bsc. Computer Science Kathmandu University ... Leapfrog Technology Inc. Kathmandu Nepal
